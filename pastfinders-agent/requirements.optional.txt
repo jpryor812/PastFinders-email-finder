@@ -1,0 +1,8 @@
+beautifulsoup4
+email-validator
+lxml
+pandas
+python-dotenv
+requests
+tenacity
+tqdm

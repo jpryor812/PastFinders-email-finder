@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+review_queue.csv
+.env
