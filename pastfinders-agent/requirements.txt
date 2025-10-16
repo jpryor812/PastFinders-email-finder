@@ -1,0 +1,3 @@
+# The agent is able to run with only the Python standard library so that
+# automated checks in offline environments succeed. For the full experience,
+# install the optional dependencies listed in requirements.optional.txt.
